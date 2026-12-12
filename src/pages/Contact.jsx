@@ -46,7 +46,7 @@ function Contact() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/enquiries",
+        "https://flowmint-backend-vnaq.onrender.com/api/enquiries",
         {
           method: "POST",
           headers: {
