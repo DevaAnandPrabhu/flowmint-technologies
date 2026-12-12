@@ -1,0 +1,279 @@
+
+/* ==============================
+   FLOWMINT FOOTER
+================================ */
+
+.footer {
+  background: #F3E9D8;
+  padding: 75px 9% 25px;
+  color: #342D25;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr 1.2fr;
+  gap: 40px;
+  padding-bottom: 65px;
+  border-bottom: 1px solid #DCCEB9;
+}
+
+/* BRAND */
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #342D25;
+  text-decoration: none;
+}
+
+.footer-logo-symbol {
+  font-size: 43px;
+  color: #C5A46D;
+  line-height: 1;
+}
+
+.footer-logo strong {
+  display: block;
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+
+.footer-logo small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #987B4F;
+  margin-top: 3px;
+}
+
+.footer-brand > p {
+  color: #82776A;
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 22px;
+}
+
+/* SOCIAL ICONS */
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.footer-socials a {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #D7C5A8;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #987B4F;
+  background: transparent;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a svg {
+  width: 19px;
+  height: 19px;
+  stroke-width: 1.7;
+}
+
+.footer-socials a:hover {
+  background: #C5A46D;
+  color: #FFFFFF;
+  border-color: #C5A46D;
+  transform: translateY(-4px);
+}
+
+/* FOOTER COLUMNS */
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.footer-column h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #342D25;
+}
+
+.footer-column > a,
+.footer-contact span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #82776A;
+  font-size: 12px;
+  line-height: 1.7;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column > a:hover {
+  color: #A17D49;
+}
+
+.footer-column > a svg {
+  flex-shrink: 0;
+  color: #A9854F;
+}
+
+.footer-contact-link {
+  color: #987B4F !important;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* MIDDLE CTA */
+
+.footer-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 55px 0;
+  border-bottom: 1px solid #DCCEB9;
+}
+
+.footer-middle h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 4vw, 45px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #342D25;
+}
+
+.footer-middle h2 span {
+  color: #B18D55;
+}
+
+/* CTA BUTTON */
+
+.footer-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #C5A46D;
+  color: #FFFFFF;
+  padding: 15px 22px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.footer-cta:hover {
+  background: #A98A57;
+  transform: translateY(-3px);
+}
+
+/* BOTTOM COPYRIGHT */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 25px;
+}
+
+.footer-bottom p,
+.footer-bottom a {
+  color: #82776A;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.footer-bottom > div {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-bottom a:hover {
+  color: #A17D49;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .footer {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 45px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 55px 7% 22px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-middle {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 40px 0;
+  }
+
+  .footer-middle h2 {
+    font-size: 32px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-bottom > div {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+}
+.footer-socials a svg {
+  width: 19px;
+  height: 19px;
+  display: block;
+}
+
+.footer-contact-link svg,
+.footer-cta svg {
+  width: 17px;
+  height: 17px;
+}

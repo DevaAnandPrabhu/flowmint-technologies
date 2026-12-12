@@ -1,0 +1,58 @@
+import { ArrowUpRight } from "lucide-react";
+import { motion } from "motion/react";
+import InfinityLoop from "../components/InfinityLoop";
+
+function Home() {
+  return (
+    <main>
+      <section className="hero" id="home">
+        <motion.div
+          className="hero-content"
+          initial={{ opacity: 0, y: 35 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          <span className="hero-label">
+            INNOVATE. BUILD. TRANSFORM.
+          </span>
+
+          <h1>
+            We Transform Ideas Into
+            <span> Powerful Digital Solutions.</span>
+          </h1>
+
+          <p>
+            From modern websites to intelligent AI-powered systems,
+            we help businesses simplify operations, innovate faster,
+            and grow digitally.
+          </p>
+
+          <div className="hero-buttons">
+            <a href="#projects" className="primary-btn">
+              Explore Our Work <ArrowUpRight size={17} />
+            </a>
+
+            <a href="#contact" className="secondary-btn">
+              Start a Project
+            </a>
+          </div>
+        </motion.div>
+
+        <div className="hero-visual">
+          <InfinityLoop />
+        </div>
+      </section>
+
+      <section className="intro-section" id="about">
+        <span>ABOUT FLOWMINT</span>
+        <h2>Technology that moves your business forward.</h2>
+        <p>
+          We create modern digital experiences and intelligent
+          software solutions that help businesses grow.
+        </p>
+      </section>
+    </main>
+  );
+}
+
+export default Home;
