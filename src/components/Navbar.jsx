@@ -18,12 +18,16 @@ function Navbar() {
 
   return (
     <header className="navbar">
-      <a href="/" className="brand" onClick={() => setMenuOpen(false)}>
-        <span className="brand-symbol">∞</span>
-        <span>
-          <strong>FlowMint</strong>
-          <small>TECHNOLOGIES</small>
-        </span>
+      <a
+        href="/"
+        className="brand"
+        onClick={() => setMenuOpen(false)}
+      >
+        <img
+          src="/FlowMint%20Technologies%20Logo.png"
+          alt="FlowMint Technologies"
+          className="brand-logo"
+        />
       </a>
 
       <button
