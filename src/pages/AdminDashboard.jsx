@@ -20,7 +20,7 @@ import {
 
 import "./AdminDashboard.css";
 
-const API_URL = "http://localhost:5000/api/enquiries";
+const API_URL = "https://flowmint-backend-vnaq.onrender.com/api/enquiries";
 
 // Attach JWT token to admin API requests
 const apiFetch = async (url, options = {}) => {
