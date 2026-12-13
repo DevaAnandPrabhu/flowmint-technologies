@@ -54,7 +54,7 @@ const projects = [
     category: "WEB APPLICATION",
     title: "Feedback Management System",
     description:
-      "A web application developed to collect and manage user feedback with secure authentication and database integration.",
+      "A web application developed   to collect and manage user feedback with secure authentication and database integration.",
     technologies: ["Python", "Flask", "JWT", "SQLite"],
     link: "",
   },
@@ -392,24 +392,33 @@ function Home() {
         </div>
       </section>
 
-      {/* FOUNDER SECTION */}
-      <section className="founder-section">
-        <div className="founder-content">
-          <span className="section-label">THE FOUNDER</span>
+      
+{/* FOUNDER SECTION */}
+<section className="founder-section">
+  <div className="founder-content">
+    <span className="section-label">MEET THE FOUNDER</span>
 
-          <h2>Founder & Technology Developer</h2>
+    <h2>Deva Anand Prabhu</h2>
 
-          <p>
-            FlowMint Technologies is founded by Deva Anand Prabhu, a
-            technology developer passionate about building web applications,
-            AI-powered solutions, and custom software.
-          </p>
+    <h3>Founder & Technology Developer</h3>
 
-          <a href="/about" className="text-link">
-            Know More <ArrowUpRight size={16} />
-          </a>
-        </div>
-      </section>
+    <p>
+      The founder of FlowMint Technologies, passionate about
+      building modern web applications, AI-powered solutions,
+      and custom software that solves real-world problems.
+    </p>
+
+    <a
+      href="https://deva-portfolio-sepia.vercel.app/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="primary-btn"
+    >
+      View Founder Portfolio <ArrowUpRight size={18} />
+    </a>
+  </div>
+</section>
+
 
       {/* CONTACT CTA */}
       <section className="contact-cta" id="contact">
