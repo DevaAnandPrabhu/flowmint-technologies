@@ -169,8 +169,8 @@ function Contact() {
 
               <div>
                 <span>Email us</span>
-                <a href="mailto:hello@flowminttechnologies.com">
-                  hello@flowminttechnologies.com
+                <a href="mailto:flowminttechnologies@gmail.com">
+                  flowminttechnologies@gmail.com
                 </a>
               </div>
             </div>
